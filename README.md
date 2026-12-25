@@ -90,6 +90,13 @@
 ## 💼 实习经历
 
 <p align="left">
+  <img align="left" width="42" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.84.0/icons/bytedance-color.svg" alt="ByteDance" />
+  <strong>字节跳动</strong> — 即将加入 Seed Model 团队<br/>
+  实习方向为 AI Infra（机器学习平台）。
+</p>
+<br clear="all" />
+
+<p align="left">
   <img align="left" width="42" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.84.0/icons/bilibili-color.svg" alt="Bilibili" />
   <strong>哔哩哔哩</strong> — 机器学习平台开发工程师<br/>
   支撑核心推荐系统业务，接触真实规模下的平台与调度问题。
@@ -134,6 +141,13 @@ I'm **Liu Mengxuan (Ceylan)**, a systems-minded engineer exploring AI infrastruc
 - [**Paper → Markdown**](https://github.com/LiuMengxuan04/translate-paper-pdf-to-md) — translates academic PDFs while preserving structure, figures, tables, equations, and citations.
 
 ### Internship Experience
+
+<p align="left">
+  <img align="left" width="42" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.84.0/icons/bytedance-color.svg" alt="ByteDance" />
+  <strong>ByteDance</strong> — Incoming AI Infrastructure Intern<br/>
+  I’ll join the Seed Model team to work on its machine learning platform.
+</p>
+<br clear="all" />
 
 <p align="left">
   <img align="left" width="42" src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-svg@1.84.0/icons/bilibili-color.svg" alt="Bilibili" />
